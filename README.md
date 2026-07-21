@@ -175,16 +175,3 @@ If you can answer those eight questions, you can usually start contributing.
 
 ---
 
-## Source basis
-
-This handbook was assembled from the supplied conversation transcript and its teaching material. The source explicitly emphasized:
-- a 2–4 hour onboarding target,
-- simple explanations with production-oriented intuition,
-- one consistent e-commerce example,
-- clickable module navigation,
-- replay and determinism before deeper Activity topics,
-- no interview-question section,
-- diagrams and code examples,
-- and a repository-style structure rather than one giant document.
-
-See the supplied source document for the original conversation context and course-derived material. fileciteturn0file0L299-L313
